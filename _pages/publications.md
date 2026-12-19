@@ -32,7 +32,7 @@ toc:
 <a class="anchor" id="articles-chapters"></a>
 
 <div class="card mt-3 p-3">
-  <h2 class="card-title font-weight-medium">Recent articles and book chapters in English</h2>
+  <h2 class="card-title font-weight-medium" id="recent-articles-and-book-chapters-in-english">Selected articles and book chapters in English</h2>
   <div class="publications">
     {% bibliography -q @*[category=articles] %}
   </div>
@@ -41,7 +41,7 @@ toc:
 <a class="anchor" id="edited-volumes"></a>
 
 <div class="card mt-3 p-3">
-  <h2 class="card-title font-weight-medium">Select edited volumes (in Russian)</h2>
+  <h2 class="card-title font-weight-medium" id="select-edited-volumes-in-russian">Selected edited volumes in Russian</h2>
   <div class="publications">
     {% bibliography -q @*[category=edited-volumes] %}
   </div>
