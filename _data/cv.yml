@@ -120,14 +120,14 @@ cv:
       - institution: Institute of Universal History, Russian Academy of Sciences
         location: Moscow, Russia
         area: History
-        studyType: Doktorskaya Dissertation (Habilitation, Full professorship)
+        studyType: Doctor of Historical Sciences (Doktor Nauk, postdoctoral degree)
         start_date: 2005
         end_date: 2005
 
       - institution: Institute of Universal History, Russian Academy of Sciences
         location: Moscow, Russia
         area: History
-        studyType: Kandidatskaya Dissertation (Ph.D. equivalent)
+        studyType: Candidate of Historical Sciences (Ph.D. equivalent)
         start_date: 1996
         end_date: 1996
 
@@ -141,7 +141,7 @@ cv:
     Current Research Projects:
       - bullet: "**Russia and the American Civil War.** Russian-language manuscript completed in 2026; revision and expansion for an English-language edition in preparation. The project examines the political translation of American debates over emancipation, federalism, nationality, democracy, and international order in nineteenth-century Russia."
 
-      - bullet: "**Historical Narratives, National Identity, and Russian Foreign Policy (working title).** New book project on the relationship among changing interpretations of the past, conceptions of Russia's place in the international order, and foreign-policy choices from the late Soviet period to the present."
+      - bullet: "**Defining Russia: The Past, the Outside World, and National Identity from Perestroika to the Present.** Book project examining how competing interpretations of the national past and representations of the outside world have shaped Russian national identity and political discourse since the late Soviet period."
 
       - bullet: "**Routledge Handbook of Contemporary Russian History.** Co-editor with Vladimir Gel'man and Sari Autio-Sarasmo; under contract with Routledge; project scheduled for completion in 2027."
 
@@ -182,14 +182,17 @@ cv:
         summary: History Department, Dartmouth College.
 
     Teaching in English:
-      - bullet: "*Civil War and Reconstruction: Global Perspectives* (BA) — The Ohio State University, Spring 2026."
+      - bullet: "*Civil War and Reconstruction: Global Perspectives* (HISTORY 3013, BA) — The Ohio State University, Spring 2026; Spring 2027 (scheduled)."
+      - bullet: "*U.S. Diplomacy to 1920* (HISTORY 3500) — The Ohio State University, Spring 2027 (scheduled)."
+      - bullet: "*American Civic Traditions* (CIVICLL 2120) — The Ohio State University, Spring 2027 (scheduled)."
+      - bullet: "*Imperial Russia* (HISTORY 3281) — The Ohio State University, Autumn 2026 (online, asynchronous)."
       - bullet: "*History of U.S.–Russian Relations* (BA) — The Ohio State University, Spring 2026."
       - bullet: "*Uses & Misuses of History: History, Memory, & Politics in Contemporary World* (BA) — The Ohio State University, Autumn 2025."
       - bullet: "*How Distant Friends Became Intimate Enemies: Russian–American Relations in Past and Present* (BA) — Wellesley College, Spring 2025."
       - bullet: "*Frenemies: History of Russian-American Relations* (BA) — Bowdoin College, Fall 2024."
       - bullet: "*History of US–Russian Relations from a Constructivist Perspective* (MA, IMARES) — European University at St. Petersburg, 2015–2022."
       - bullet: "*Historical Memory and Historical Politics* (BA) — Smolny (SPbU–Bard), Spring 2015."
-      - bullet: "*Introduction into Russian History* (BA, U.S. Exchange students) — Volgograd State University, 1993–2010."
+      - bullet: "*Introduction to Russian History* (BA, U.S. Exchange students) — Volgograd State University, 1993–2010."
 
     Teaching in Russian:
       - bullet: "*Russian–U.S. Relations throughout History and to the Present* (MA in Russian) — The Ohio State University, Fall 2025."
@@ -198,7 +201,7 @@ cv:
       - bullet: "*History of Russian–American Relations* (MA) — Middlebury College Summer Language School, 2025."
       - bullet: "*Battle for the Past: Use and Misuse of History* (MA) — Middlebury College Summer Language School, 2025."
       - bullet: "*History and Politics* (MA, Political Science) — European University at St. Petersburg, 2015–2023."
-      - bullet: "*Introduction into American Studies* (Political Science) — European University at St. Petersburg, 2015–2023."
+      - bullet: "*Introduction to American Studies* (Political Science) — European University at St. Petersburg, 2015–2023."
       - bullet: "**Volgograd State University, 1992–2014 —** *U.S. History* (BA, American Studies, 1999–2014); *History of Historical Knowledge* (BA, History, 1993–2014); *Modern History of Europe and America* (1992–1999)."
       - bullet: "Advised students' MA (in Russian and English) and *Kandidatskaya* (PhD-equivalent) dissertations."
 
@@ -240,22 +243,25 @@ cv:
         end_date: 1998
 
     Editorial Boards:
+      - name: "[*Istoricheskaya ekspertiza (Historical Expertise)*](https://www.istorex.org/) — Member, Editorial Board (2025–present)."
+        icon: fa-solid fa-book
+
+      - name: "[*REGION: Regional Studies of Russia, Eastern Europe, and Central Asia*](https://eng.rus.or.kr/homepage/custom/regioncopy) — Member, Editorial Board (2020–present)."
+        icon: fa-solid fa-book
+
+      - name: "[*The Journal of Russian American Studies*](https://journals.ku.edu/jras/about/editorialTeam) — Member, Editorial Board (2017–present)."
+        icon: fa-solid fa-book
+
+      - name: "*Philosophy. Journal of the Higher School of Economics* — Member, International Editorial Board (2022–2025)."
+        icon: fa-solid fa-book
+
+      - name: "*Vestnik Volgogradskogo Universiteta. Seria 4: Istoria. Regionovedenie. Mezhdunarodnye otnoshenia* — Editor-in-Chief (2008–2015); Member, Editorial Council (2009–2024)."
+        icon: fa-solid fa-book
+
+      - name: "*Amerikanskii Ezhegodnik* (American Yearbook, Russian Academy of Sciences) — Member, Editorial Board (2008–2025)."
+        icon: fa-solid fa-book
+
       - name: "*Americana* (Volgograd State University) — Editor-in-Chief, vols. 10–16 (2008–2021); Deputy Chief Editor, vols. 1–9 (1997–2007)."
-        icon: fa-solid fa-book
-
-      - name: "*Amerikanskii Ezhegodnik* (American Yearbook, Russian Academy of Sciences) — Editorial Board (2008–2025)."
-        icon: fa-solid fa-book
-
-      - name: "[*The Journal of Russian American Studies*](https://newprairiepress.org/jrs/) — Editorial Board (2017–present)."
-        icon: fa-solid fa-book
-
-      - name: "[*REGION: Regional Studies of Russia, Eastern Europe, and Central Asia*](https://www.slavica.com/journal/region) — Editorial Board (2020–present)."
-        icon: fa-solid fa-book
-
-      - name: "[*Filosofia: Journal of the Higher School of Economics*](https://philosophy.hse.ru/en/journal) — Editorial Board (2022–present)."
-        icon: fa-solid fa-book
-
-      - name: "*Vestnik Volgogradskogo Universiteta. Seria 4: Istoria. Regionovedenie. Mezhdunarodnye otnoshenia* — Editor-in-Chief (Sept 2015 – July 2024); member of Editorial Board (2009–present)."
         icon: fa-solid fa-book
 
     Conferences Organized:
@@ -271,7 +277,7 @@ cv:
       - name: "**[Research Initiative on Post-Soviet Space (RIPSS), University of Melbourne](https://arts.unimelb.edu.au/school-of-historical-and-philosophical-studies/our-research/research-centres-hubs-and-groups/ripss/_recache#our-people)** — International Advisory Board Member (2025–present)."
         icon: fa-solid fa-users
 
-      - name: "**Russian Society of the Historians of the U.S.A.** — Council member (since 2012)."
+      - name: "**Russian Society of the Historians of the U.S.A.** — Council member (2012–2026)."
         icon: fa-solid fa-users
 
       - name: "**PONARS Eurasia** (Program on New Approaches to Research and Security in Eurasia) — Member since 1999; Executive Committee 2003–2005."
