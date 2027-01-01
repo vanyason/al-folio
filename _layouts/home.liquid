@@ -1,0 +1,44 @@
+---
+layout: default
+---
+<div class="home-page">
+  <header class="home-profile">
+    <div class="home-portrait">
+      {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
+      {% assign profile_alt = site.first_name | append: ' ' | append: site.last_name | append: ' — profile photo' %}
+      {% include figure.liquid path=profile_image_path sizes="(min-width: 768px) 205px, 120px" alt=profile_alt loading="eager" cache_bust=true %}
+    </div>
+    <div class="home-identity">
+      <h1>
+        {{ site.first_name }}
+        {{ site.middle_name }}
+        {{ site.last_name }}
+      </h1>
+      <p class="home-specialization">{{ page.specialization }}</p>
+      <p class="home-role">{{ page.subtitle }}</p>
+      <p class="home-affiliation">{{ page.profile.more_info }}</p>
+    </div>
+    {% if page.social %}
+      <div class="home-social">{% social_links %}</div>
+    {% endif %}
+    <div class="home-bio">{{ content }}</div>
+  </header>
+
+  <section class="home-section home-books" aria-labelledby="featured-books">
+    <div class="home-section-heading">
+      <h2 id="featured-books">Featured Books</h2>
+      <a href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">→</span></a>
+    </div>
+    {% bibliography --group_by none --query @book[category=books-en && selected=true] --template featured_book %}
+  </section>
+
+  {% if page.announcements.enabled %}
+    <section class="home-section home-news" aria-labelledby="recent-news">
+      <div class="home-section-heading">
+        <h2 id="recent-news">Recent News</h2>
+        <a href="{{ '/news/' | relative_url }}">News archive <span aria-hidden="true">→</span></a>
+      </div>
+      {% include news.liquid limit=true %}
+    </section>
+  {% endif %}
+</div>

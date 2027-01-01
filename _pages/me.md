@@ -1,27 +1,25 @@
 ---
-layout: about
-title: Me
+layout: home
+title: Home
 permalink: /
 nav: true
 nav_order: 0
-subtitle: 'Doctor of Science (History), Visiting Professor of History, <a href="https://history.osu.edu/">The Ohio State University</a> (2025–2027).'
+specialization: Historian of U.S.–Russian relations, American foreign policy, and the politics of memory.
+subtitle: 'Visiting Professor of History, <a href="https://history.osu.edu/">The Ohio State University</a> (2025–2027)'
 
 profile:
-  align: left
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>Department of History</p>
-    <p>The Ohio State University</p>
-    <p>Columbus, Ohio</p>
+  more_info: Doctor of Science (History) · Department of History · Columbus, Ohio
 
-social: true # includes social icons at the bottom of the page
+social: true
+featured_publisher_links:
+  kurilla2026echoes: https://www.bloomsbury.com/us/echoes-of-the-american-civil-war-abroad-9781666920307/
+announcements:
+  enabled: true
+  scrollable: false
+  limit: 3
 ---
 
-I am a historian of U.S.–Russian relations, American foreign policy, and the politics of memory, with a particular interest in the international dimensions of the American Civil War and the political uses of history in contemporary Russia.
-
-I am currently Visiting Professor of History at [The Ohio State University](https://history.osu.edu/), where I teach courses on U.S.–Russian relations and the global dimensions of the American Civil War.
-
-My recent English-language books include *Distant Friends and Intimate Enemies: A History of American–Russian Relations* (Cambridge University Press, 2025), co-authored with David S. Foglesong and Victoria I. Zhuravleva; *Battle for the Past: How Politics Rewrites History* (Palgrave Macmillan, 2025); and *Americans and All the Rest: Identity and Foreign Policy in U.S. History* (Palgrave Macmillan, 2026), the English edition of my 2024 Prosvetitel Prize-winning Russian book.
+My research focuses particularly on the international dimensions of the American Civil War and the political uses of history in contemporary Russia. At Ohio State, I teach courses on U.S.–Russian relations and the global dimensions of the American Civil War.
 
 I left Russia after publicly opposing the war against Ukraine and was [dismissed](https://www.themoscowtimes.com/2024/03/05/anti-war-historian-fired-from-st-petersburgs-european-university-a84342) from the European University at St. Petersburg in 2024.

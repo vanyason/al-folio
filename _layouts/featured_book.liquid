@@ -1,0 +1,63 @@
+---
+---
+{% assign publication_url = '/publications/#' | append: entry.key | relative_url %}
+{% assign publisher_url = page.featured_publisher_links[entry.key] | default: entry.cambridge | default: entry.springer | default: entry.bloomsbury %}
+{% assign people = entry.author_array %}
+{% assign author_count = people | size %}
+{% assign role = '' %}
+{% if author_count == 0 %}
+  {% assign people = entry.editor_array %}
+  {% assign editor_count = people | size %}
+  {% if editor_count == 1 %}
+    {% assign role = ' (ed.)' %}
+  {% else %}
+    {% assign role = ' (eds.)' %}
+  {% endif %}
+{% endif %}
+<article class="featured-book" aria-labelledby="featured-{{ entry.key }}">
+  <a class="featured-cover" href="{{ publication_url }}" aria-label="{{ entry.title | escape }} — publication details">
+    <img
+      src="{{ entry.preview | prepend: '/assets/img/publication_preview/' | relative_url }}"
+      alt="{{ entry.title | escape }} — cover"
+      loading="lazy"
+    >
+  </a>
+  <div class="featured-book-info">
+    <h3 id="featured-{{ entry.key }}">
+      <a href="{{ publication_url }}">{{ entry.title }}</a>
+    </h3>
+    <p class="featured-authors">
+      {%- for person in people -%}
+        {%- unless forloop.first -%}
+          {%- if forloop.last -%}
+            {%- if forloop.length > 2 -%}{{ ', ' }}{%- else -%}{{ ' ' }}{%- endif -%}
+            {{- 'and ' -}}
+          {%- else -%}
+            {{- ', ' -}}
+          {%- endif -%}
+        {%- endunless -%}
+        {{- person.first | append: ' ' | append: person.last -}}
+        {%- if person.suffix != blank -%}{{ ' ' | append: person.suffix }}{%- endif -%}
+      {%- endfor -%}
+      {{- role -}}
+    </p>
+    <p class="featured-publisher">
+      {% if publisher_url -%}
+        <a href="{{ publisher_url }}">{{ entry.publisher }}</a>
+      {%- else -%}
+        {{- entry.publisher -}}
+      {%- endif -%}
+      , {{ entry.year }}
+    </p>
+    {% if entry.note %}
+      <p class="featured-note">
+        {% if entry.note_link_text and entry.note_link_url %}
+          {% capture note_link %}<a href="{{ entry.note_link_url }}">{{ entry.note_link_text }}</a>{% endcapture %}
+          {{ entry.note | replace_first: entry.note_link_text, note_link }}
+        {% else %}
+          {{ entry.note }}
+        {% endif %}
+      </p>
+    {% endif %}
+  </div>
+</article>

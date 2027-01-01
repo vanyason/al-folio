@@ -1,0 +1,288 @@
+.home-page {
+  .home-profile {
+    display: grid;
+    grid-template-columns: 205px minmax(0, 1fr);
+    grid-template-areas:
+      "portrait identity"
+      "portrait social"
+      "portrait bio";
+    column-gap: 2rem;
+    row-gap: 0.7rem;
+    align-items: start;
+  }
+
+  .home-portrait {
+    grid-area: portrait;
+
+    figure {
+      margin: 0;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 0.25rem;
+    }
+  }
+
+  .home-identity {
+    grid-area: identity;
+
+    h1 {
+      font-size: clamp(2.15rem, 4.5vw, 3.2rem);
+      font-weight: 400;
+      line-height: 1.08;
+      margin: 0 0 0.6rem;
+    }
+  }
+
+  .home-role {
+    font-size: 1.13rem;
+    font-weight: 500;
+    line-height: 1.4;
+    margin-bottom: 0.25rem;
+  }
+
+  .home-specialization {
+    font-size: 1.2rem;
+    font-weight: 500;
+    line-height: 1.4;
+    margin-bottom: 0.45rem;
+  }
+
+  .home-affiliation {
+    font-size: 0.9rem;
+    margin: 0;
+  }
+
+  .home-social {
+    grid-area: social;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
+
+    a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2rem;
+      height: 2rem;
+      font-size: 1.25rem;
+      color: var(--global-text-color);
+
+      &:hover,
+      &:focus-visible {
+        color: var(--global-theme-color);
+      }
+
+      img,
+      svg {
+        width: 1.25rem;
+        height: 1.25rem;
+      }
+    }
+  }
+
+  .home-bio {
+    grid-area: bio;
+    line-height: 1.6;
+
+    p {
+      margin-bottom: 0.65rem;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  .home-section {
+    border-top: 1px solid var(--global-divider-color);
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+  }
+
+  .home-section-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.3rem 1rem;
+    margin-bottom: 1.25rem;
+
+    h2 {
+      font-size: 1.9rem;
+      font-weight: 400;
+      margin: 0;
+    }
+
+    > a {
+      font-size: 0.95rem;
+      white-space: nowrap;
+    }
+
+    span {
+      color: inherit;
+    }
+  }
+
+  .home-books .bibliography {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.5rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .featured-cover {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    height: 15rem;
+    margin-bottom: 1rem;
+
+    img {
+      display: block;
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+  }
+
+  .featured-book-info {
+    h3 {
+      font-size: 1.03rem;
+      font-weight: 600;
+      line-height: 1.4;
+      margin: 0 0 0.6rem;
+
+      a {
+        color: inherit;
+      }
+    }
+
+    p {
+      font-size: 0.9rem;
+      line-height: 1.45;
+      margin-bottom: 0.45rem;
+    }
+
+    .featured-note {
+      border-left: 2px solid var(--global-theme-color);
+      padding-left: 0.65rem;
+      margin-top: 0.7rem;
+      font-weight: 500;
+    }
+  }
+
+  .home-news table {
+    margin-bottom: 0;
+
+    th,
+    td {
+      padding: 0.65rem 0;
+      color: var(--global-text-color);
+      line-height: 1.5;
+      vertical-align: top;
+    }
+
+    th {
+      padding-right: 1rem;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    tr + tr {
+      border-top: 1px solid var(--global-divider-color);
+    }
+  }
+
+  @media (max-width: 819px) {
+    .home-books .bibliography {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.75rem 2rem;
+    }
+  }
+
+  @media (max-width: 767px) {
+    .home-profile {
+      grid-template-columns: 120px minmax(0, 1fr);
+      grid-template-areas:
+        "portrait identity"
+        "social social"
+        "bio bio";
+      column-gap: 1rem;
+    }
+
+    .home-identity h1 {
+      font-size: clamp(1.75rem, 6vw, 2.5rem);
+    }
+
+    .home-role {
+      font-size: 1rem;
+    }
+
+    .home-specialization {
+      font-size: 1rem;
+    }
+
+    .home-affiliation {
+      font-size: 0.85rem;
+    }
+
+    .home-social a {
+      width: 2.35rem;
+      height: 2.35rem;
+    }
+
+    .home-news table th {
+      white-space: normal;
+      min-width: 5.5rem;
+    }
+  }
+
+  @media (max-width: 539px) {
+    .home-profile {
+      grid-template-columns: 105px minmax(0, 1fr);
+    }
+
+    .home-books .bibliography {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.25rem;
+
+      li + li {
+        padding-top: 1.25rem;
+        border-top: 1px solid var(--global-divider-color);
+      }
+    }
+
+    .featured-book {
+      display: grid;
+      grid-template-columns: minmax(0, 36%) minmax(0, 1fr);
+      gap: 1rem;
+      align-items: start;
+    }
+
+    .featured-cover {
+      height: auto;
+      margin: 0;
+      align-items: flex-start;
+
+      img {
+        width: 100%;
+        max-height: 12.5rem;
+        object-fit: contain;
+        object-position: top;
+      }
+    }
+
+    .home-section-heading h2 {
+      font-size: 1.65rem;
+    }
+  }
+}
