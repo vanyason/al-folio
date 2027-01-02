@@ -1,7 +1,10 @@
 ---
 ---
-{% assign publication_url = '/publications/#' | append: entry.key | relative_url %}
 {% assign publisher_url = page.featured_publisher_links[entry.key] | default: entry.cambridge | default: entry.springer | default: entry.bloomsbury %}
+{% assign book_url = publisher_url %}
+{% if entry.doi %}
+  {% assign book_url = entry.doi | prepend: 'https://doi.org/' %}
+{% endif %}
 {% assign people = entry.author_array %}
 {% assign author_count = people | size %}
 {% assign role = '' %}
@@ -15,7 +18,7 @@
   {% endif %}
 {% endif %}
 <article class="featured-book" aria-labelledby="featured-{{ entry.key }}">
-  <a class="featured-cover" href="{{ publication_url }}" aria-label="{{ entry.title | escape }} — publication details">
+  <a class="featured-cover" href="{{ book_url }}" aria-label="{{ entry.title | escape }} — publisher page">
     <img
       src="{{ entry.preview | prepend: '/assets/img/publication_preview/' | relative_url }}"
       alt="{{ entry.title | escape }} — cover"
@@ -24,7 +27,7 @@
   </a>
   <div class="featured-book-info">
     <h3 id="featured-{{ entry.key }}">
-      <a href="{{ publication_url }}">{{ entry.title }}</a>
+      <a href="{{ book_url }}">{{ entry.title }}</a>
     </h3>
     <p class="featured-authors">
       {%- for person in people -%}

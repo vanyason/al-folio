@@ -1,0 +1,100 @@
+---
+---
+{%- assign metadata = page.research_metadata[entry.key] -%}
+{%- assign title_parts = entry.title | split: ' [' -%}
+{%- assign original_title = title_parts.first -%}
+{%- assign translation = '' -%}
+{%- if title_parts.size > 1 -%}
+  {%- assign translation = title_parts.last | remove: ']' -%}
+{%- endif -%}
+{%- assign translation = metadata.translation | default: translation -%}
+{%- assign publisher = metadata.publisher | default: entry.publisher -%}
+{%- assign publication_url = entry.cambridge
+  | default: entry.springer
+  | default: entry.bloomsbury
+  | default: entry.nlo
+  | default: entry.html
+  | default: entry.website
+-%}
+{%- if entry.doi -%}
+  {%- assign publication_url = entry.doi | prepend: 'https://doi.org/' -%}
+{%- endif -%}
+{%- assign publication_url = metadata.url | default: publication_url -%}
+{%- assign people = entry.author_array -%}
+{%- assign role = 'With ' -%}
+{%- if entry.type == 'book' and entry.editor_array -%}
+  {%- assign people = entry.editor_array -%}
+  {%- assign role = 'Edited with ' -%}
+{%- endif -%}
+{%- assign collaborators = people | where_exp: 'person', "person.last != 'Kurilla'" -%}
+{%- capture formatted_title -%}
+  {%- if entry.type == 'book' -%}
+    <em>{{ original_title }}</em>
+  {%- elsif translation != blank -%}
+    «{{ original_title }}»
+  {%- else -%}
+    “{{ original_title }}.”
+  {%- endif -%}
+{%- endcapture -%}
+<span class="research-citation" data-publication-key="{{ entry.key }}">
+  {%- if publication_url != blank -%}
+    <a href="{{ publication_url }}">{{ formatted_title }}</a>
+  {%- else -%}
+    {{ formatted_title }}
+  {%- endif -%}
+  {%- if translation != blank -%}
+    {{ ' [' | append: translation | append: '].' }}
+  {%- elsif entry.type == 'book' -%}
+    .
+  {%- endif -%}
+  {%- if collaborators.size > 0 -%}
+    {{ ' ' | append: role }}
+    {%- for person in collaborators -%}
+      {%- unless forloop.first -%}
+        {%- if forloop.last -%}
+          {%- if forloop.length > 2 -%}{{ ', ' }}{%- else -%}{{ ' ' }}{%- endif -%}
+          {{- 'and ' -}}
+        {%- else -%}
+          {{- ', ' -}}
+        {%- endif -%}
+      {%- endunless -%}
+      {{- person.first | append: ' ' | append: person.last -}}
+    {%- endfor -%}
+    .
+  {%- endif -%}
+  {%- if entry.type == 'book' -%}
+    {{ ' ' -}}
+    {{- publisher }}, {{ entry.year }}.
+  {%- elsif entry.type == 'incollection' -%}
+    {{ ' In ' -}}
+    <em>{{ entry.booktitle }}</em>
+    {%- if metadata.include_editors -%}
+      {{ ', edited by ' }}
+      {%- for editor in entry.editor_array -%}
+        {%- unless forloop.first -%}
+          {%- if forloop.last -%}
+            {%- if forloop.length > 2 -%}{{ ', ' }}{%- else -%}{{ ' ' }}{%- endif -%}
+            {{- 'and ' -}}
+          {%- else -%}
+            {{- ', ' -}}
+          {%- endif -%}
+        {%- endunless -%}
+        {{- editor.first | append: ' ' | append: editor.last -}}
+      {%- endfor -%}
+    {%- endif -%}
+    . {{ publisher }}, {{ entry.year -}}
+    {%- if entry.pages %}, pp. {{ entry.pages }}{% endif %}.
+  {%- elsif entry.type == 'article' -%}
+    {{ ' ' -}}
+    <em>{{ entry.journal }}</em>
+    {%- if entry.volume -%}{{ ' ' | append: entry.volume }}{%- endif -%}
+    {%- if entry.number -%}{{ ', no. ' | append: entry.number }}{%- endif -%}
+    {%- if entry.volume or entry.number -%}
+      {{ ' (' | append: entry.year | append: ')' }}
+    {%- else -%}
+      {{ ', ' | append: entry.year }}
+    {%- endif -%}
+    {%- if entry.pages -%}{{ ': ' | append: entry.pages }}{%- endif -%}
+    .
+  {%- endif -%}
+</span>

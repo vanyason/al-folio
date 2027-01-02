@@ -1,0 +1,69 @@
+.research-page {
+  line-height: 1.6;
+
+  h2 {
+    font-size: 1.85rem;
+    font-weight: 400;
+    margin: 2rem 0 1.25rem;
+  }
+
+  h3 {
+    font-size: 1.35rem;
+    font-weight: 500;
+    line-height: 1.35;
+    margin-bottom: 0.65rem;
+  }
+
+  h4 {
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 1rem 0 0.45rem;
+  }
+
+  .research-topic + .research-topic,
+  .research-projects {
+    border-top: 1px solid var(--global-divider-color);
+    margin-top: 1.75rem;
+    padding-top: 1.5rem;
+  }
+
+  .research-topic .bibliography {
+    margin: 0;
+    padding-left: 1.2rem;
+
+    li {
+      margin-bottom: 0.45rem;
+      padding-left: 0.15rem;
+    }
+  }
+
+  .research-citation a em {
+    color: inherit;
+  }
+
+  .research-projects h2 {
+    margin-top: 0;
+  }
+
+  .research-project + .research-project {
+    margin-top: 1.5rem;
+  }
+
+  .research-project-status {
+    margin-bottom: 0.4rem;
+  }
+
+  .research-publications-link {
+    margin-top: 1.75rem;
+  }
+
+  @media (max-width: 575px) {
+    h2 {
+      font-size: 1.55rem;
+    }
+
+    h3 {
+      font-size: 1.2rem;
+    }
+  }
+}
