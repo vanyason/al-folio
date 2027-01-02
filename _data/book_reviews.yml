@@ -1,0 +1,206 @@
+# Books are ordered by the newest edition. Keys refer to _bibliography/papers.bib.
+# Keep anchors stable because Publications links directly to these sections.
+- anchor: echoes
+  books: [kurilla2026echoes]
+  quotes:
+    - text: >-
+        This collection encapsulates essays from some of the pioneers in globalizing the American Civil War, including timely new contributions by Russian scholars. The war and its legacy resonated across the globe in complicated ways that continue to inform and misinform foreign views of the United States.
+      attribution: Brian Schoen, The Ohio State University
+      source: Publisher endorsement, Bloomsbury
+      url: https://www.bloomsbury.com/us/echoes-of-the-american-civil-war-abroad-9781666920307/
+
+- anchor: americans-and-all-the-rest
+  books: [kurilla2026americans, kurilla2024americans]
+  note: Reviews of the Russian edition (2024).
+  reviews:
+    - citation: >-
+        Ядова М. А. Рецензия на кн.: Курилла И. И. *Американцы и все остальные: истоки и смысл внешней политики США*.
+        *Социальные и гуманитарные науки. Отечественная и зарубежная литература. Серия 11: Социология*, № 2 (2024): 91–97.
+      url: https://doi.org/10.31249/rsoc/2024.02.06
+    - citation: >-
+        Фадеева Л. А. «Идеологическая аргументация внешнеполитической идентичности Соединенных Штатов Америки».
+        *Вестник РУДН. Серия: Политология* 26, № 4 (2024): 853–859.
+      url: https://doi.org/10.22363/2313-1438-2024-26-4-853-859
+
+- anchor: distant-friends
+  books: [foglesong2025distant]
+  quotes:
+    - text: >-
+        Although each author took primary responsibility for chapters aligned with their particular expertise, they also revised and commented on one another’s contributions. The result is a remarkably cohesive coauthored work that reads with great fluency.
+      attribution: Rósa Magnúsdóttir
+      source: "*The Russian Review* 85, no. 4 (2026), p. 582"
+      url: https://doi.org/10.1111/russ.70182
+    - text: >-
+        Overall, Distant Friends and Intimate Enemies is an ambitious, insightful, and immensely detailed work that greatly advances our understanding of American–Russian relations, mutual perceptions, and the role of image-making in international affairs.
+      attribution: Anna Giluch
+      source: "*History* (2026), p. 3"
+      url: https://doi.org/10.1111/1468-229X.70160
+  reviews:
+    - citation: >-
+        Simon Miles. Review of *Distant Friends and Intimate Enemies: A History of American-Russian Relations*.
+        *The American Historical Review* 131, no. 4 (2026): 1815–1817.
+      url: https://doi.org/10.1093/ahr/rhag518
+    - citation: >-
+        Rósa Magnúsdóttir. Review of *Distant Friends and Intimate Enemies: A History of American-Russian Relations*.
+        *The Russian Review* 85, no. 4 (2026): 582–583.
+      url: https://doi.org/10.1111/russ.70182
+    - citation: >-
+        Anna Giluch. Review of *Distant Friends and Intimate Enemies: A History of American-Russian Relations*.
+        *History* (2026).
+      url: https://doi.org/10.1111/1468-229X.70160
+    - citation: >-
+        Maria Lipman. “Distant Friends and Intimate Enemies: A History of American-Russian Relations.”
+        *Foreign Affairs*, December 16, 2025.
+      url: https://www.foreignaffairs.com/reviews/distant-friends-and-intimate-enemies-history-american-russian-relations
+      link_label: Review
+    - citation: >-
+        Virginia Olmsted McGraw. “Virginia Olmsted McGraw on David S. Foglesong, Ivan Kurilla, and Victoria I. Zhuravleva’s
+        *Distant Friends and Intimate Enemies: A History of American-Russian Relations*.”
+        *Society for U.S. Intellectual History*, March 8, 2026.
+      url: https://s-usih.org/2026/03/virginia-olmsted-mcgraw-on-david-s-foglesong-ivan-kurilla-and-victoria-i-zhuravlevas-distant-friends-and-intimate-enemies-a-history-of-american-russian-relations/
+      link_label: Review
+
+- anchor: battle-for-the-past
+  books: [kurilla2025battle, kurilla2022bitva]
+  note: Reviews of the Russian edition (2022).
+  quotes:
+    - text: >-
+        Unlike popular science literature, the book does not simplify complex issues. Ivan Kurilla just tells stories—and tells them masterfully and with ease.
+      attribution: Sergey V. Moshkin
+      source: "*Changing Societies & Personalities* 6, no. 2 (2022), p. 456"
+      url: https://doi.org/10.15826/csp.2022.6.2.184
+  reviews:
+    - citation: >-
+        Sergey V. Moshkin. “The Past Bursts into the Present.”
+        *Changing Societies & Personalities* 6, no. 2 (2022): 455–461.
+      url: https://doi.org/10.15826/csp.2022.6.2.184
+    - citation: >-
+        Тесля А. А. «Слишком важное дело». *Историческая экспертиза*, № 3 (32) (2022): 446–449.
+      url: https://www.istorex.org/_files/ugd/ac1e3a_f70dc1037f99457eb20424947270344f.pdf
+      link_label: PDF
+    - citation: >-
+        Хут Л. Р. «Клио как „девушка для утешения“, или Что происходит с историей, когда она попадает в руки политиков».
+        *Историческая экспертиза*, № 2 (31) (2022): 244–260.
+      url: https://www.istorex.org/_files/ugd/ac1e3a_2989c9e91eee4537a3df3c9107eaf65c.pdf
+      link_label: PDF
+    - citation: >-
+        Чубукова Д. Г. Рецензия на книгу «Битва за прошлое: Как политика меняет историю».
+        *Фольклор: структура, типология, семиотика* 6, № 3 (2023): 137–142.
+      url: https://doi.org/10.28995/2658-5294-2023-6-3-137-142
+
+- anchor: zaklyatye-druzya
+  books: [kurilla2018zaklyatye]
+  reviews:
+    - citation: >-
+        Chris Monday. Review of *Заклятые друзья: История мнений, фантазий, контактов, взаимо(не)понимания России и США*.
+        *The Russian Review* 79, no. 1 (2020): 158–159.
+      url: https://onlinelibrary.wiley.com/doi/10.1111/russ.12259
+      link_label: Journal website
+    - citation: >-
+        Осипова Э. Ф. «Россия и Америка: „Заклятые друзья?“».
+        *Американистика: Актуальные подходы и современные исследования*, вып. 11 (2019): 349–353.
+    - citation: >-
+        Балла О. «Россия и Америка: взаимно искажая отраженья?» *Дружба народов*, № 9 (2020).
+      url: https://magazines.gorky.media/druzhba/2020/9/rossiya-i-amerika-vzaimno-iskazhaya-otrazhenya.html
+      link_label: Review
+
+- anchor: istoriya
+  books: [kurilla2017istoriya]
+  reviews:
+    - citation: >-
+        Соколов Н. «История как диалог с прошлым». *Троицкий вариант – Наука*, 7 ноября 2017.
+      url: https://trv-science.ru/2017/11/07/istoriya-kak-dialog-s-proshlym/
+      link_label: Review
+    - citation: >-
+        Сумм Л. «Настоящее — цель книги». *Троицкий вариант – Наука*, 7 ноября 2017.
+      url: https://trv-science.ru/2017/11/07/nastoyaschee-tsel-knigi/
+      link_label: Review
+    - citation: >-
+        Балла О. «Так будет не всегда». *In Kyiv*, 25 июня 2017.
+      url: https://inkyiv.com.ua/2017/06/tak-budet-ne-vsegda/
+      link_label: Review
+
+- anchor: russian-soviet-studies
+  books: [kurilla2016russian]
+  reviews:
+    - citation: >-
+        Jennifer M. Hudson. Review of *Russian/Soviet Studies in the United States, Amerikanistika in Russia:
+        Mutual Representations in Academic Projects*. *The Russian Review* 76, no. 4 (2017): 779–780.
+      # The journal assigns one DOI to the complete Book Reviews section.
+      url: https://doi.org/10.1111/russ.12157
+      link_label: DOI (Book Reviews section)
+    - citation: >-
+        Nina Rozhanovskaya. “US-Russian Relations, a Historical Perspective of Shifting Perceptions.”
+        *Russia Direct*, June 21, 2016.
+
+- anchor: rossiya-dvukhtysyachnykh
+  books: [kurilla2011rossiya]
+  reviews:
+    - citation: >-
+        Stephen White. Review of *Россия двухтысячных: стереоскопический взгляд*.
+        *Slavic Review* 72, no. 2 (2013): 442–444.
+      url: https://doi.org/10.5612/slavicreview.72.2.0442
+
+- anchor: rossiya-ssha-uchebniki
+  books: [kurilla2009rossiya]
+  reviews:
+    - citation: >-
+        Mark H. Teeter. “Beyond Peter the Great and Honest Abe.” *The Moscow News*, June 22–24, 2010, p. 3.
+    - citation: >-
+        Баталов Э. Я. «Образы России и США в учебниках другой стороны».
+        *США. Канада: Экономика. Политика. Культура*, № 8 (2010): 61–74.
+    - citation: >-
+        Yuri Stulov. Review of *Россия и США на страницах учебников: Опыт взаимных репрезентаций*.
+        *Russian Journal of Communication* 4, nos. 1–2 (2011): 147–150.
+      url: https://doi.org/10.1080/19409419.2011.10756800
+    - citation: >-
+        Janet E. Dean. Review of *Россия и США на страницах учебников: Опыт взаимных репрезентаций*.
+        *Russian Journal of Communication* 4, nos. 1–2 (2011): 150–153.
+      url: https://doi.org/10.1080/19409419.2011.10756801
+
+- anchor: zaokeanskie-partnery
+  books: [kurilla2005zaokeanskie]
+  quotes:
+    - text: >-
+        Nonetheless, Kurilla has established a high standard of bicultural historical scholarship which is much to be admired, respected, and, hopefully, emulated.
+      attribution: Norman E. Saul
+      source: "*The Russian Review* 65, no. 4 (2006), p. 698"
+      url: https://www.jstor.org/stable/3877272
+    - text: >-
+        Kurilla deserves credit for writing a first-rate account of a pivotal yet lesser known era of Russian-American relations.
+      attribution: Lucien J. Frary
+      source: "*Journal of the Early Republic* 26, no. 3 (2006), p. 495"
+      url: https://www.jstor.org/stable/30043440
+  reviews:
+    - citation: >-
+        Norman E. Saul. Review of *Заокеанские партнеры: Америка и Россия в 1830–1850-е годы*.
+        *The Russian Review* 65, no. 4 (2006): 697–698.
+      url: https://www.jstor.org/stable/3877272
+      link_label: JSTOR
+    - citation: >-
+        Lucien J. Frary. Review of *Заокеанские партнеры: Америка и Россия в 1830–1850-е годы*.
+        *Journal of the Early Republic* 26, no. 3 (2006): 492–495.
+      url: https://www.jstor.org/stable/30043440
+      link_label: JSTOR
+    - citation: >-
+        J. Dane Hartgrove. Review of *Заокеанские партнеры: Америка и Россия в 1830–1850-е годы*.
+        *The Journal of American History* 93, no. 2 (2006): 521–522.
+      url: https://doi.org/10.2307/4486278
+    - citation: >-
+        Serhii I. Zhuk. Review of *Заокеанские партнеры: Америка и Россия в 1830–1850-е годы*.
+        *The American Historical Review* 111, no. 4 (2006): 1136–1137.
+      url: https://doi.org/10.1086/ahr.111.4.1136
+    - citation: >-
+        Крючкова О. Ю. «Дистанция дружбы». *США. Канада: Экономика. Политика. Культура*, № 3 (2006): 123–126.
+        Англоязычная версия опубликована в *Social Sciences* 37, no. 4 (2006).
+    - citation: >-
+        Журавлева В. И. «Взаимный интерес: российско-американские отношения в 30–50-е годы XIX века».
+        *Вестник Института Кеннана в России*, вып. 9 (2006): 121–124.
+    - citation: >-
+        Шпотов Б. М. Рецензия на книгу «Заокеанские партнеры». *Новая и новейшая история*, № 3 (2006): 245–247.
+
+- anchor: voiti-v-krug
+  books: [kurilla1997voyti]
+  reviews:
+    - citation: >-
+        Кислов А. К. *Новая и новейшая история*, № 3 (1999): 237–238.

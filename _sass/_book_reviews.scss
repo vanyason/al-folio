@@ -1,0 +1,74 @@
+.book-reviews {
+  line-height: 1.6;
+
+  .review-book {
+    border-top: 1px solid var(--global-divider-color);
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    scroll-margin-top: 6rem;
+  }
+
+  .review-editions .bibliography {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .review-edition {
+    display: grid;
+    grid-template-columns: 100px minmax(0, 1fr);
+    align-items: start;
+    gap: 1.25rem;
+    margin-bottom: 1.5rem;
+
+    img {
+      width: 100%;
+      height: auto;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      font-weight: 500;
+      line-height: 1.4;
+      margin: 0 0 0.5rem;
+    }
+
+    p {
+      margin-bottom: 0.35rem;
+    }
+  }
+
+  blockquote {
+    border-left: 2px solid var(--global-divider-color);
+    font-size: 1rem;
+    margin: 1.25rem 0;
+    padding: 0.25rem 0 0.25rem 1rem;
+
+    p {
+      margin-bottom: 0.6rem;
+    }
+
+    footer {
+      font-size: 0.9rem;
+    }
+  }
+
+  .review-list {
+    padding-left: 1.25rem;
+
+    li {
+      margin-bottom: 0.85rem;
+    }
+  }
+
+  @media (max-width: 575px) {
+    .review-edition {
+      grid-template-columns: 70px minmax(0, 1fr);
+      gap: 0.85rem;
+
+      h2 {
+        font-size: 1.15rem;
+      }
+    }
+  }
+}

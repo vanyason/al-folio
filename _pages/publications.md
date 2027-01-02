@@ -11,6 +11,8 @@ toc:
 
 {% include bib_search.liquid %}
 
+<p class="mt-3"><a href="{{ '/publications/reviews/' | relative_url }}"><strong>Book Reviews</strong></a></p>
+
 <a class="anchor" id="books-english"></a>
 
 <div class="card mt-3 p-3">

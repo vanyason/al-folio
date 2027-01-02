@@ -1,0 +1,40 @@
+---
+---
+{% assign publisher_url = page.publisher_links[entry.key]
+  | default: entry.cambridge
+  | default: entry.springer
+  | default: entry.bloomsbury
+  | default: entry.alpina
+  | default: entry.nlo
+  | default: entry.ozon
+  | default: entry.rusneb
+  | default: entry.website
+%}
+{% assign people = entry.author_array %}
+{% assign people_count = people | size %}
+{% if people_count == 0 %}{% assign people = entry.editor_array %}{% endif %}
+<div class="review-edition">
+  <img
+    src="{{ entry.preview | prepend: '/assets/img/publication_preview/' | relative_url }}"
+    alt="{{ entry.title | escape }} — cover"
+    loading="lazy"
+  >
+  <div>
+    <h2 id="review-{{ entry.key }}">{{ entry.title }} ({{ entry.year }})</h2>
+    <p>
+      {%- if people_count == 0 %}Edited by {% endif -%}
+      {%- for person in people -%}
+        {%- unless forloop.first -%}{{ ', ' }}{%- endunless -%}
+        {{- person.first | append: ' ' | append: person.last -}}
+      {%- endfor -%}
+    </p>
+    <p>
+      {% if publisher_url -%}
+        <a href="{{ publisher_url }}">{{ entry.publisher }}</a>
+      {%- else -%}
+        {{- entry.publisher -}}
+      {%- endif -%}
+      , {{ entry.year }}.
+    </p>
+  </div>
+</div>

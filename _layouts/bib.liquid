@@ -218,6 +218,12 @@
 
     <!-- Links/Buttons -->
     <div class="links">
+      {% if page.permalink == '/publications/' %}
+        {% assign reviews = site.data.book_reviews | where_exp: 'book', 'book.books contains entry.key' | first %}
+        {% if reviews %}
+          <a class="mr-2" href="{{ '/publications/reviews/' | relative_url }}#{{ reviews.anchor }}">Reviews</a>
+        {% endif %}
+      {% endif %}
       {% if entry.award %}
         <a class="award btn btn-sm z-depth-0" role="button">
           {%- if entry.award_name %}{{ entry.award_name }}{% else %}Awarded{% endif -%}
