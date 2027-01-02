@@ -23,17 +23,30 @@ publisher_links:
         <blockquote>
           <p>{{ quote.text | escape }}</p>
           <footer>
-            {{ quote.attribution | escape }}<br>
-            <a href="{{ quote.url }}">{{ quote.source | markdownify | remove: '<p>' | remove: '</p>' | strip }}</a>
+            {% if quote.citation %}
+              <a href="{{ quote.url }}">
+                {{ quote.citation | markdownify | remove: '<p>' | remove: '</p>' | strip }}
+                {% if quote.page %}Quote on p. {{ quote.page }}.{% endif %}
+              </a>
+            {% else %}
+              {{ quote.attribution | escape }}<br>
+              <a href="{{ quote.url }}">{{ quote.source | markdownify | remove: '<p>' | remove: '</p>' | strip }}</a>
+            {% endif %}
           </footer>
         </blockquote>
       {% endfor %}
-      {% if book.reviews %}
+      {% if book.reviews.size > 0 %}
+        {% if book.quotes.size > 0 %}<h3 class="other-reviews-heading">Other reviews</h3>{% endif %}
         <ul class="review-list">
           {% for review in book.reviews %}
             <li>
-              {{ review.citation | markdownify | remove: '<p>' | remove: '</p>' | strip }}
-              {% if review.url %}<a href="{{ review.url }}">{{ review.link_label | default: 'DOI' }}</a>{% endif %}
+              {% assign review_url = review.additional_links.first.url | default: review.url %}
+              {% assign citation = review.citation | markdownify | remove: '<p>' | remove: '</p>' | strip %}
+              {% if review_url %}
+                <a href="{{ review_url }}">{{ citation }}</a>
+              {% else %}
+                {{ citation }}
+              {% endif %}
             </li>
           {% endfor %}
         </ul>

@@ -1,6 +1,10 @@
 .book-reviews {
   line-height: 1.6;
 
+  a em {
+    color: inherit;
+  }
+
   .review-book {
     border-top: 1px solid var(--global-divider-color);
     margin-top: 2rem;
@@ -51,6 +55,12 @@
     footer {
       font-size: 0.9rem;
     }
+  }
+
+  .other-reviews-heading {
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 1.5rem 0 0.75rem;
   }
 
   .review-list {

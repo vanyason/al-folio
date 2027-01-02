@@ -12,11 +12,15 @@
 - anchor: americans-and-all-the-rest
   books: [kurilla2026americans, kurilla2024americans]
   note: Reviews of the Russian edition (2024).
-  reviews:
-    - citation: >-
+  quotes:
+    - text: >-
+        Книга известного российского американиста Ивана Ивановича Куриллы «Американцы и все остальные: истоки и смысл внешней политики США» вышла совсем недавно, но уже успела завоевать симпатии читателей, став бестселлером. Причин тому несколько. Во-первых, это вызвано несомненными достоинствами самой работы, сочетающей научность и исследовательскую скрупулезность с увлекательностью изложения и нетривиальностью авторского взгляда.
+      citation: >-
         Ядова М. А. Рецензия на кн.: Курилла И. И. *Американцы и все остальные: истоки и смысл внешней политики США*.
         *Социальные и гуманитарные науки. Отечественная и зарубежная литература. Серия 11: Социология*, № 2 (2024): 91–97.
+      page: 92
       url: https://doi.org/10.31249/rsoc/2024.02.06
+  reviews:
     - citation: >-
         Фадеева Л. А. «Идеологическая аргументация внешнеполитической идентичности Соединенных Штатов Америки».
         *Вестник РУДН. Серия: Политология* 26, № 4 (2024): 853–859.
@@ -26,28 +30,27 @@
   books: [foglesong2025distant]
   quotes:
     - text: >-
-        Although each author took primary responsibility for chapters aligned with their particular expertise, they also revised and commented on one another’s contributions. The result is a remarkably cohesive coauthored work that reads with great fluency.
-      attribution: Rósa Magnúsdóttir
-      source: "*The Russian Review* 85, no. 4 (2026), p. 582"
+        It is difficult to do this book justice in a brief review. Distant Friends and Intimate Enemies: A History of American-Russian Relations is the work of an all-star team in the field. […] The result is a remarkably cohesive coauthored work that reads with great fluency.
+      citation: >-
+        Rósa Magnúsdóttir. Review of *Distant Friends and Intimate Enemies: A History of American-Russian Relations*.
+        *The Russian Review* 85, no. 4 (2026): 582–583.
+      page: 582
       url: https://doi.org/10.1111/russ.70182
     - text: >-
         Overall, Distant Friends and Intimate Enemies is an ambitious, insightful, and immensely detailed work that greatly advances our understanding of American–Russian relations, mutual perceptions, and the role of image-making in international affairs.
-      attribution: Anna Giluch
-      source: "*History* (2026), p. 3"
-      url: https://doi.org/10.1111/1468-229X.70160
-  reviews:
-    - citation: >-
-        Simon Miles. Review of *Distant Friends and Intimate Enemies: A History of American-Russian Relations*.
-        *The American Historical Review* 131, no. 4 (2026): 1815–1817.
-      url: https://doi.org/10.1093/ahr/rhag518
-    - citation: >-
-        Rósa Magnúsdóttir. Review of *Distant Friends and Intimate Enemies: A History of American-Russian Relations*.
-        *The Russian Review* 85, no. 4 (2026): 582–583.
-      url: https://doi.org/10.1111/russ.70182
-    - citation: >-
+      citation: >-
         Anna Giluch. Review of *Distant Friends and Intimate Enemies: A History of American-Russian Relations*.
         *History* (2026).
+      page: 3
       url: https://doi.org/10.1111/1468-229X.70160
+    - text: >-
+        Though the book favors more recent history, it offers a laudably comprehensive picture of the sweep of Russo-American relations. It also uses a sufficiently wide enough aperture that public opinion, illustrated through the inclusion of a fascinating array of political cartoons, is taken as seriously as relations between policymakers.
+      citation: >-
+        Simon Miles. Review of *Distant Friends and Intimate Enemies: A History of American-Russian Relations*.
+        *The American Historical Review* 131, no. 4 (2026): 1815–1817.
+      page: 1816
+      url: https://doi.org/10.1093/ahr/rhag518
+  reviews:
     - citation: >-
         Maria Lipman. “Distant Friends and Intimate Enemies: A History of American-Russian Relations.”
         *Foreign Affairs*, December 16, 2025.
@@ -65,19 +68,18 @@
   note: Reviews of the Russian edition (2022).
   quotes:
     - text: >-
-        Unlike popular science literature, the book does not simplify complex issues. Ivan Kurilla just tells stories—and tells them masterfully and with ease.
-      attribution: Sergey V. Moshkin
-      source: "*Changing Societies & Personalities* 6, no. 2 (2022), p. 456"
-      url: https://doi.org/10.15826/csp.2022.6.2.184
-  reviews:
-    - citation: >-
+        Ivan Kurilla’s book is a true scientific page-turner. […] Unlike popular science literature, the book does not simplify complex issues. Ivan Kurilla just tells stories—and tells them masterfully and with ease. A kaleidoscope of stories, and the author’s outstanding erudition and impeccable style capture and hold the reader’s attention to the last page.
+      citation: >-
         Sergey V. Moshkin. “The Past Bursts into the Present.”
         *Changing Societies & Personalities* 6, no. 2 (2022): 455–461.
+      page: 456
       url: https://doi.org/10.15826/csp.2022.6.2.184
-    - citation: >-
+    - text: >-
+        Но если разные главы книги обращаются к событиям в разных частях мира, то все они раз за разом соотносятся с российской ситуацией – и в этом другая, едва ли не ценнейшая роль книги, поскольку в итоге она де-экзотизирует Россию для самих отечественных читателей.
+      citation: >-
         Тесля А. А. «Слишком важное дело». *Историческая экспертиза*, № 3 (32) (2022): 446–449.
       url: https://www.istorex.org/_files/ugd/ac1e3a_f70dc1037f99457eb20424947270344f.pdf
-      link_label: PDF
+  reviews:
     - citation: >-
         Хут Л. Р. «Клио как „девушка для утешения“, или Что происходит с историей, когда она попадает в руки политиков».
         *Историческая экспертиза*, № 2 (31) (2022): 244–260.
@@ -90,30 +92,34 @@
 
 - anchor: zaklyatye-druzya
   books: [kurilla2018zaklyatye]
+  quotes:
+    - text: >-
+        Он вообще ведет себя очень неортодоксально, делая основным предметом книги «то, что обычно остается в примечаниях»; при выборе между широко известными сюжетами и теми, что известны лишь узким специалистам, отдавая предпочтение последним. Он рассматривает ту самую изнанку русско-американской ткани, к которой крепятся ее узелки.
+      citation: >-
+        Балла О. «Россия и Америка: взаимно искажая отраженья?» *Дружба народов*, № 9 (2020).
+      url: https://magazines.gorky.media/druzhba/2020/9/rossiya-i-amerika-vzaimno-iskazhaya-otrazhenya.html
   reviews:
     - citation: >-
         Chris Monday. Review of *Заклятые друзья: История мнений, фантазий, контактов, взаимо(не)понимания России и США*.
         *The Russian Review* 79, no. 1 (2020): 158–159.
-      url: https://onlinelibrary.wiley.com/doi/10.1111/russ.12259
-      link_label: Journal website
+      url: https://www.jstor.org/stable/10.2307/48588206
+      link_label: JSTOR
     - citation: >-
         Осипова Э. Ф. «Россия и Америка: „Заклятые друзья?“».
         *Американистика: Актуальные подходы и современные исследования*, вып. 11 (2019): 349–353.
-    - citation: >-
-        Балла О. «Россия и Америка: взаимно искажая отраженья?» *Дружба народов*, № 9 (2020).
-      url: https://magazines.gorky.media/druzhba/2020/9/rossiya-i-amerika-vzaimno-iskazhaya-otrazhenya.html
-      link_label: Review
 
 - anchor: istoriya
   books: [kurilla2017istoriya]
+  quotes:
+    - text: >-
+        «История» Ивана Куриллы — прочный и вместе с тем дышащий текст. Читая и перечитывая книгу, начинаешь кружить рядом с тем или иным ее сюжетом и переспрашивать: с какого момента греки осознали «историю» как особую дисциплину? Что было у вавилонян, египтян и прочих персов на том месте, где греки и римляне создавали историю? Как насчет политики истории и политики памяти в древнем мире? За каждым из этих вопросов — возможность новых книг.
+      citation: >-
+        Сумм Л. «Настоящее — цель книги». *Троицкий вариант – Наука*, 7 ноября 2017.
+      url: https://trv-science.ru/2017/11/07/nastoyaschee-tsel-knigi/
   reviews:
     - citation: >-
         Соколов Н. «История как диалог с прошлым». *Троицкий вариант – Наука*, 7 ноября 2017.
       url: https://trv-science.ru/2017/11/07/istoriya-kak-dialog-s-proshlym/
-      link_label: Review
-    - citation: >-
-        Сумм Л. «Настоящее — цель книги». *Троицкий вариант – Наука*, 7 ноября 2017.
-      url: https://trv-science.ru/2017/11/07/nastoyaschee-tsel-knigi/
       link_label: Review
     - citation: >-
         Балла О. «Так будет не всегда». *In Kyiv*, 25 июня 2017.
@@ -129,6 +135,9 @@
       # The journal assigns one DOI to the complete Book Reviews section.
       url: https://doi.org/10.1111/russ.12157
       link_label: DOI (Book Reviews section)
+      additional_links:
+        - url: https://www.jstor.org/stable/10.2307/48588261
+          label: JSTOR
     - citation: >-
         Nina Rozhanovskaya. “US-Russian Relations, a Historical Perspective of Shifting Perceptions.”
         *Russia Direct*, June 21, 2016.
@@ -163,25 +172,19 @@
   quotes:
     - text: >-
         Nonetheless, Kurilla has established a high standard of bicultural historical scholarship which is much to be admired, respected, and, hopefully, emulated.
-      attribution: Norman E. Saul
-      source: "*The Russian Review* 65, no. 4 (2006), p. 698"
+      citation: >-
+        Norman E. Saul. Review of *Заокеанские партнеры: Америка и Россия в 1830–1850-е годы*.
+        *The Russian Review* 65, no. 4 (2006): 697–698.
+      page: 698
       url: https://www.jstor.org/stable/3877272
     - text: >-
         Kurilla deserves credit for writing a first-rate account of a pivotal yet lesser known era of Russian-American relations.
-      attribution: Lucien J. Frary
-      source: "*Journal of the Early Republic* 26, no. 3 (2006), p. 495"
-      url: https://www.jstor.org/stable/30043440
-  reviews:
-    - citation: >-
-        Norman E. Saul. Review of *Заокеанские партнеры: Америка и Россия в 1830–1850-е годы*.
-        *The Russian Review* 65, no. 4 (2006): 697–698.
-      url: https://www.jstor.org/stable/3877272
-      link_label: JSTOR
-    - citation: >-
+      citation: >-
         Lucien J. Frary. Review of *Заокеанские партнеры: Америка и Россия в 1830–1850-е годы*.
         *Journal of the Early Republic* 26, no. 3 (2006): 492–495.
+      page: 495
       url: https://www.jstor.org/stable/30043440
-      link_label: JSTOR
+  reviews:
     - citation: >-
         J. Dane Hartgrove. Review of *Заокеанские партнеры: Америка и Россия в 1830–1850-е годы*.
         *The Journal of American History* 93, no. 2 (2006): 521–522.
@@ -204,3 +207,8 @@
   reviews:
     - citation: >-
         Кислов А. К. *Новая и новейшая история*, № 3 (1999): 237–238.
+    - citation: >-
+        Соломатина В. М. Реферат книги «Войти в круг великих держав…»: Дэниел Уэбстер и внешняя политика США в середине XIX века.
+        *Социальные и гуманитарные науки. Отечественная и зарубежная литература. Серия 5: История*, № 3 (1999): 194–195.
+      url: https://cyberleninka.ru/article/n/99-03-037-kurilla-i-i-quotvoyti-v-krug-velikih-derzhav-quot-d-uebster-i-vneshnyaya-politika-ssha-v-seredine-h1h-v-ran-in-t-vseobsch-istorii
+      link_label: Publication
